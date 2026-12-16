@@ -17,7 +17,7 @@ from telethon.sessions import StringSession
 # ==========================================
 # إعدادات البوت والادمن و API
 # ==========================================
-BOT_TOKEN = "9090751943:AAEMnchQNRIU8DUTjGrZPcug1-OW_SYappA"
+BOT_TOKEN = "9214967849:AAFL69ip9y7D_Ogh6NYBHpN8y-6VNJxqP98"
 ADMIN_ID = 8229338360
 OWNER_USERNAME = "@X6_N9"
 OWNER_URL = "https://t.me/X6_N9"
